@@ -4,5 +4,3 @@ I build tools for digital sovereignty: apps that run on your own hardware and ke
 
 - 🎧 [cabs](https://github.com/MoSattler/cabs): iPhone app for your Audiobookshelf server
 - 🎮 [stault](https://github.com/MoSattler/stault): desktop launcher for your GameVault server
-
-📍 Barcelona
